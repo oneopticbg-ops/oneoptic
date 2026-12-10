@@ -64,11 +64,11 @@
    "media_type": "CAROUSEL_ALBUM",
    "permalink": "https://www.instagram.com/p/DRMQILsCrIP/",
    "timestamp": "2025-11-18T08:40:13+0000",
-   "reach": 292,
+   "reach": 293,
    "saved": 0,
    "shares": 3,
    "total_interactions": 33,
-   "score": 0.1404
+   "score": 0.1399
   },
   {
    "id": "18015322568571434",
@@ -143,70 +143,143 @@
  ],
  "competitors": [
   {
+   "username": "persol",
+   "followers": 445801,
+   "avg_er": 0.00263,
+   "top_posts": [
+    {
+     "id": "17924349696452788",
+     "caption": "Joe Keery wears the PO3373S at the 2026 US Open in New York City.⁣\n#PersolIcons",
+     "comments_count": 17,
+     "like_count": 3976,
+     "media_type": "IMAGE",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/930663893_18648631324029760_6433520609571093555_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NPNnNF6VYpEQ7kNvwGkqgWq&_nc_oc=AdrRzbLwEcME-MxVc60q5d84P8anBFZ3lQ1Hf4WJrPSCgRv-41gwBxXGgLzj1ZuZN1s&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_Q1-wnIV5UByeDsggbvRiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUO8LVr0MLHEBn_BOGOeob5xxomKnkadzZiF4Hemh4pVQ&oe=6B201135",
+     "permalink": "https://www.instagram.com/p/DgIHplQk9Iy/",
+     "timestamp": "2026-11-24T14:00:19+0000",
+     "er": 0.00896
+    },
+    {
+     "id": "17928673989425685",
+     "caption": "Two icons, one shared perspective. \nIn Ivrea, the birthplace of Olivetti’s legacy, persol, archiviostoricoolivetti, and fondazioneaolivetti come together to celebrate a deep-rooted commitment to craftsmanship, heritage, and Italian Maestria. Brought to life by pierfrancescofavino, the evening honors the values connecting both brands: a devotion to design, ingenuity, and timeless functional beauty. \n\n#PersolOlivetti #PersolIcons",
+     "comments_count": 33,
+     "like_count": 3216,
+     "media_type": "CAROUSEL_ALBUM",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/869885280_18639117748029760_4097939506133726990_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NMetrsFDE8AQ7kNvwH-Pijv&_nc_oc=Adqw_PZxNo0c4ZaHGmo0GJ0vGj_ER-labIQ_1uQ0gZOXfF-8PFjccKBDNZkQfFrsIFs&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_Q1-wnIV5UByeDsggbvRiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUIsp6_fStn_eePJJ_lBd8NJcFHH5E-deJmqGOcTbgbWA&oe=6B2044A1",
+     "permalink": "https://www.instagram.com/p/De-Wu_OCK_-/",
+     "timestamp": "2026-10-26T22:28:05+0000",
+     "er": 0.00729
+    },
+    {
+     "id": "18150886222604566",
+     "caption": "Crafted for winter light. This new version of the Persol 649 brings sculpted volume and material depth to the alpine landscape, redefining a classic silhouette for FW26.⁣\n#PersolIcons",
+     "comments_count": 21,
+     "like_count": 2350,
+     "media_type": "CAROUSEL_ALBUM",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/927502834_18648362371029760_8921337935408766879_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HK0bszh0i90Q7kNvwG_l5jo&_nc_oc=Ado7Pre0eayCxGW-jYH1O5AU9waYCHrnQ-69yL2hOuVuwmDdjwmN3cU8lb9ALrPOIk0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_Q1-wnIV5UByeDsggbvRiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU9mEb4XFw_PYY11xVF3wu6wNveRyZXppUQhQ8tDPehtA&oe=6B203DE7",
+     "permalink": "https://www.instagram.com/p/DgFi6G2kmmT/",
+     "timestamp": "2026-11-23T14:00:36+0000",
+     "er": 0.00532
+    },
+    {
+     "id": "18115371305337068",
+     "caption": "A closer look at the new interpretation of the Persol 649 — defined by bold sculptural volume and refined metal detailing.",
+     "comments_count": 21,
+     "like_count": 2225,
+     "media_type": "CAROUSEL_ALBUM",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/914332309_18646655872029760_6516273658845724736_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=0s0I6RbpRI4Q7kNvwGeGq18&_nc_oc=AdrrSqBJLDiE2msG-8lwaVHvGyydVc2Z7deEewTlAQSz65jsqNUfNMp6X5uPdgwb8s0&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_Q1-wnIV5UByeDsggbvRiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXS1DJ3YKfp65utyD5Wi9HF3poyvLtRc9NWNyPlbZTznA&oe=6B203006",
+     "permalink": "https://www.instagram.com/p/Df2GGtzE_nS/",
+     "timestamp": "2026-11-17T14:00:24+0000",
+     "er": 0.00504
+    },
+    {
+     "id": "17979017277177748",
+     "caption": "Introducing the XLSV Vol. 16 Limited Edition: a unique take on the PO3269S in transparent green acetate with gradient brown lenses, paired with a matching leather-toggled strap and special packaging. ⁣\n#PersolIcons",
+     "comments_count": 10,
+     "like_count": 2083,
+     "media_type": "CAROUSEL_ALBUM",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/937046956_18651122026029760_2928080219080322412_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=HZ9PUJaZIkUQ7kNvwG2xRhs&_nc_oc=Adp3ft-P7syBHQOKn80tODqzJJOs8MnKwyeNxHFERUzgkgccOCRSXfinq9xY1tBgiQY&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_Q1-wnIV5UByeDsggbvRiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWqeobj7UlTMdMN4vMeMF-oLjfCgxFmreJUxx2IxBVMgw&oe=6B2016CA",
+     "permalink": "https://www.instagram.com/p/DgfS0XMmMcR/",
+     "timestamp": "2026-12-03T14:00:19+0000",
+     "er": 0.00469
+    },
+    {
+     "id": "17993341857029976",
+     "caption": "Artist Djo (Joe Keery) headlines All Points East in the PO8001S from our SS26 Riviera Collection. #PersolIcons",
+     "comments_count": 7,
+     "like_count": 2023,
+     "media_type": "IMAGE",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/839559340_18632467795029760_4653240125142562811_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=NhoCxumccmwQ7kNvwFfGL_H&_nc_oc=AdqHx6KnBTSIQqqT5m75NwQRoMfhy-pbWqb2SMjTduSItyjOii2HeCpI2Ci0Gs4MB8E&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=_Q1-wnIV5UByeDsggbvRiQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVOQO6ViSm6Wba_h_-y5JO-f-xIqykFtQYfNTx3k5PwsQ&oe=6B202954",
+     "permalink": "https://www.instagram.com/p/DeO_bFtGFTi/",
+     "timestamp": "2026-10-08T13:00:19+0000",
+     "er": 0.00455
+    }
+   ]
+  },
+  {
    "username": "silhouetteeyewear",
-   "followers": 128030,
-   "avg_er": 0.0026,
+   "followers": 128237,
+   "avg_er": 0.00258,
    "top_posts": [
     {
      "id": "18019565696988166",
      "caption": "Lighter than you expect. 13 grams. Dynamics Colorwave Contour in Burgundy. \n\n5581 in 9340 Black / Red. \n\n#silhouetteeyewear #TheArtOfLightness #DynamicsColorwaveContour",
-     "comments_count": 37,
-     "like_count": 1152,
+     "comments_count": 40,
+     "like_count": 1236,
      "media_type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DgNeg4mCOym/",
      "timestamp": "2026-11-26T15:56:44+0000",
-     "er": 0.00929
+     "er": 0.00995
     },
     {
      "id": "18439037020194191",
      "caption": "The unmistakable Silhouette language in four expressions.\n\nWhich one is your favourite?\n\n#silhouetteeyewear #TheArtOfLightness #dynamicscolorwavecontour",
-     "comments_count": 14,
-     "like_count": 601,
+     "comments_count": 16,
+     "like_count": 605,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/902510648_18644058958008381_3259129532811513395_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=6oOxL74Fts0Q7kNvwG3xvT8&_nc_oc=AdrFHWsrJhOJWAXzv0lkE4s8KhxyuicNrrjhqsOvG7KKR2WZap8NzdHqx--kCFtu_BU&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=J1uJnFnAkISFZ4UFDEgM1A&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUnEDq8lvm5blRZaJpMi4OZfyJFt8sntSH9-tx2P7bt3g&oe=6B16F847",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/902510648_18644058958008381_3259129532811513395_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=TgKeOp9Zl4oQ7kNvwEQtQJH&_nc_oc=AdoVemVggS2itwYB0bOcPVmGLvhE1tbLrCAyygfy5ZdP5-Y0OPDKwfw3IeF3rPaN1ZU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=VIfD_p1qgu-9kAPp1shu3w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXdMe-_ZPuSaDaAYjhquj8LGoPVzeDjvbZwfmdocrei-A&oe=6B2032C7",
      "permalink": "https://www.instagram.com/p/Dfr_O5vCmtS/",
      "timestamp": "2026-11-13T15:47:48+0000",
-     "er": 0.0048
-    },
-    {
-     "id": "18100482212569246",
-     "caption": "A new chapter begins in Hamburg. \n\nWe celebrated the HOUSE OF SILHOUETTE opening - surrounded by inspiring faces, good energy and, of course, our lightest eyewear. \n\nExperience our new store for yourself. Now at Kaisergalerie Hamburg. \n\n#silhouetteeyewear #theArtofLightness #houseofsilhouette",
-     "comments_count": 58,
-     "like_count": 440,
-     "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/831065060_18629103829008381_1373714675216165378_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=vaZ6jkscz0YQ7kNvwFx0RWm&_nc_oc=Adr15L_D_j1XEdH4sBVcmfM_jcQ_tZjYUgms5sywMsZuu17BzVPxDJtkzusjvMNi9s0&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=J1uJnFnAkISFZ4UFDEgM1A&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUKv7uCMJZSvD3q5bBTo4qpEeF2TFS_OqKMSKxguMYqQg&oe=6B16FB59",
-     "permalink": "https://www.instagram.com/p/Dd_hs5EiizY/",
-     "timestamp": "2026-10-02T12:51:46+0000",
-     "er": 0.00389
+     "er": 0.00484
     },
     {
      "id": "18095614991689277",
      "caption": "A brighter outlook for the season, framed in color.\nWhich shade lifts your spirits when autumn turns grey?\n\n#silhouetteeyewear #TheArtOfLightness #ClearSky #dynamicscolorwavecontour",
      "comments_count": 12,
-     "like_count": 470,
+     "like_count": 473,
      "media_type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfSQtNODecn/",
      "timestamp": "2026-11-03T16:00:38+0000",
-     "er": 0.00376
+     "er": 0.00378
     },
     {
      "id": "18072732008592469",
      "caption": "Precision rewards a slower look. Atelier Next. Nothing is without intention.\n\n#silhouetteeyewear #TheArtOfLightness #AtelierNext",
      "comments_count": 10,
-     "like_count": 458,
+     "like_count": 460,
      "media_type": "VIDEO",
-     "media_url": "https://scontent-sea5-2.cdninstagram.com/o1/v/t2/f2/m86/AQOB7ApTZ9kB0kdk8xaP_cxHcbWtdDj_29p-gyDdhNbwgNRU-U7hz0qEBqOsPAwgRhCJV9cBLQ5e-rkzfWAMOsQ2ezpeKLpLeyju0W0.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ohc=2i9wrdTF9scQ7kNvwHeIo2f&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg2MzU2NTk5NTQwMDgzODEsImFzc2V0X2FnZV9kYXlzIjo0MywidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjE2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f55e684de995be2c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GOEU3MDJCQjk1MTI0RkZGOTM0MDU3MTA0RTcwQ0IwRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYzM0EyNkJGOEU2OTQ3NUZBQkI3OTI4OEUxRTQ0MkI4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb6xLW7lsKaQhUCKAJDMywXQDDXCj1wo9cYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=J1uJnFnAkISFZ4UFDEgM1A&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7_UwL-aWb7F60bt_qh0K9D9KOKJDK86auitKjJgAoV6PlS6TCgvVmLRT9HHEYT10C-BAuYt4mL_BLqfyCHCo-OgPgkK57gzQVefmS2maRBpF1sDJcd-jwSy0wdU8C3xtbTz&oh=00_AQX17UASrhECO3US5fIpUV-CWu7_86lxIfK5btCpzPqItw&oe=6B13072D",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m86/AQOB7ApTZ9kB0kdk8xaP_cxHcbWtdDj_29p-gyDdhNbwgNRU-U7hz0qEBqOsPAwgRhCJV9cBLQ5e-rkzfWAMOsQ2ezpeKLpLeyju0W0.mp4?_nc_cat=108&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=jZ9mh1BgmWkQ7kNvwHNi_Wo&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg2MzU2NTk5NTQwMDgzODEsImFzc2V0X2FnZV9kYXlzIjo1MCwidmlfdXNlY2FzZV9pZCI6MTIzNzQsImR1cmF0aW9uX3MiOjE2LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&vs=f55e684de995be2c&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GOEU3MDJCQjk1MTI0RkZGOTM0MDU3MTA0RTcwQ0IwRF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzYzM0EyNkJGOEU2OTQ3NUZBQkI3OTI4OEUxRTQ0MkI4X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACb6xLW7lsKaQhUCKAJDMywXQDDXCj1wo9cYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=VIfD_p1qgu-9kAPp1shu3w&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_kegxjZtjydR7Qlog3CUkrj7qVNW19Gxr8Ib7aEHWQImYsEH6Q7B5ilYX-RsbUeCEoWQ51YwKa1Y4Bde4e30Azz16nxSbw_0aIJ--xPwnra3vc4ZXEHQoWLv6euCxriZOLX&oh=00_AQWY6NMXUFo9VdP7RgzQzna64igXzcL-Nd5kIzR-M0yyVQ&oe=6B1C41AD",
      "permalink": "https://www.instagram.com/reel/DeuNL7GjRqT/",
      "timestamp": "2026-10-20T15:57:15+0000",
-     "er": 0.00366
+     "er": 0.00367
+    },
+    {
+     "id": "18359485297283577",
+     "caption": "Precious yet discreet by design. A detail made to be noticed by those who know.\n\n#silhouetteeyewear #TheArtOfLightness #AtelierNext",
+     "comments_count": 13,
+     "like_count": 436,
+     "media_type": "CAROUSEL_ALBUM",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t39.30808-6/938189345_1605797954926177_2853347746613399437_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=iw6JDx384EsQ7kNvwHhDGQX&_nc_oc=Adro2yPpZ0jakGXa9WrHig7NuzHHndZjBHyp1yoKpAMJWMTS8pZ5a_yj-P8cw5lV7eE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=VIfD_p1qgu-9kAPp1shu3w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWfrK9X3eAqNscuzruOnhKvo1LZyr8REjaeAsjS1tmMLw&oe=6B202E52",
+     "permalink": "https://www.instagram.com/p/Dgc7wSjBoo0/",
+     "timestamp": "2026-12-02T16:00:11+0000",
+     "er": 0.0035
     },
     {
      "id": "17889028995504565",
      "caption": "Designed to reward a closer look: two expressions of Dynamics Colorwave Contour. \n\nA quiet olive, soft against the skin, and a classic tortoise reimagined in vivid blue and amber.\n\n#silhouetteeyewear #TheArtOfLightness #dynamicscolorwavecontour",
      "comments_count": 10,
-     "like_count": 378,
+     "like_count": 379,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t39.30808-6/899789360_1581870393985600_6646624618598457201_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QZXcFKwGtvYQ7kNvwFZyaux&_nc_oc=Adq9FbMYkqSZiaFe2T5BTc0Uw_YmPw_VpTFDl_fiP5tRkdQzyz4lZu7qfVdhVr7Vl9M&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=J1uJnFnAkISFZ4UFDEgM1A&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUNHioU67hvvPOLpIHPx_zx6BhVJGDIt8-b4qWTdzOVKA&oe=6B17063E",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t39.30808-6/899789360_1581870393985600_6646624618598457201_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=E-R0sMDjHKsQ7kNvwGSVwcb&_nc_oc=AdqyS__uX0Yriq98C1mFIXzVGxewi7ZOr9PNoO25tGgP3heG2_c7vtH1zW5gy_A9T-A&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=VIfD_p1qgu-9kAPp1shu3w&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWEkyIHeuWAxAH5QSw1QlOT3W3ox79s065Cl_jFBoseiw&oe=6B2040BE",
      "permalink": "https://www.instagram.com/p/Dfm5w_om03_/",
      "timestamp": "2026-11-11T16:23:49+0000",
      "er": 0.00303
@@ -214,133 +287,49 @@
    ]
   },
   {
-   "username": "persol",
-   "followers": 445512,
-   "avg_er": 0.00247,
-   "top_posts": [
-    {
-     "id": "17924349696452788",
-     "caption": "Joe Keery wears the PO3373S at the 2026 US Open in New York City.⁣\n#PersolIcons",
-     "comments_count": 16,
-     "like_count": 3355,
-     "media_type": "IMAGE",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/930663893_18648631324029760_6433520609571093555_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=7xny13M8LnwQ7kNvwGRFYHj&_nc_oc=Adp8o9xTdZ9hLPPhjM2OD1uafeqzdlKF_FdDnt-Jq3a_IVS7-JiPKjIZe0witt-j4PM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PzGLNWc3FS78oJLmN6rhiw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQX22gOgSFppc2f5xzD56Q1Z9_lHkmhkekyVgeDBZkHIow&oe=6B170EF5",
-     "permalink": "https://www.instagram.com/p/DgIHplQk9Iy/",
-     "timestamp": "2026-11-24T14:00:19+0000",
-     "er": 0.00757
-    },
-    {
-     "id": "17928673989425685",
-     "caption": "Two icons, one shared perspective. \nIn Ivrea, the birthplace of Olivetti’s legacy, persol, archiviostoricoolivetti, and fondazioneaolivetti come together to celebrate a deep-rooted commitment to craftsmanship, heritage, and Italian Maestria. Brought to life by pierfrancescofavino, the evening honors the values connecting both brands: a devotion to design, ingenuity, and timeless functional beauty. \n\n#PersolOlivetti #PersolIcons",
-     "comments_count": 33,
-     "like_count": 3211,
-     "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/869885280_18639117748029760_4097939506133726990_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=DExUf-oswGkQ7kNvwFhyrUe&_nc_oc=Adpm-9XlL4RzxbSSqrZzxxLJHRV-IOMqTd4REJ6UrNP7eEztzT5N5e-002tiPopX1Do&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PzGLNWc3FS78oJLmN6rhiw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVf6SBkpPFM_l4cNCOxQ1vm0CwZplv8fKkUFzUMxKVyJg&oe=6B170A21",
-     "permalink": "https://www.instagram.com/p/De-Wu_OCK_-/",
-     "timestamp": "2026-10-26T22:28:05+0000",
-     "er": 0.00728
-    },
-    {
-     "id": "18150886222604566",
-     "caption": "Crafted for winter light. This new version of the Persol 649 brings sculpted volume and material depth to the alpine landscape, redefining a classic silhouette for FW26.⁣\n#PersolIcons",
-     "comments_count": 20,
-     "like_count": 2191,
-     "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/927502834_18648362371029760_8921337935408766879_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=109&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=1ZK5OWHyIQUQ7kNvwEjSnbK&_nc_oc=AdqChJK6v0jz4EZLDAmuCbz4BNZh_tJmuKN9_zek6batd_wcWOAUVviQUkNGr9omrog&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PzGLNWc3FS78oJLmN6rhiw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXNUuPtW0NHiXzzEe9mDYerL9oqklmxyX99dBCEg4HoIQ&oe=6B170367",
-     "permalink": "https://www.instagram.com/p/DgFi6G2kmmT/",
-     "timestamp": "2026-11-23T14:00:36+0000",
-     "er": 0.00496
-    },
-    {
-     "id": "18115371305337068",
-     "caption": "A closer look at the new interpretation of the Persol 649 — defined by bold sculptural volume and refined metal detailing.",
-     "comments_count": 20,
-     "like_count": 2161,
-     "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/914332309_18646655872029760_6516273658845724736_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5gG5h7cPGVYQ7kNvwHa_Ig5&_nc_oc=AdosShj12_M8UbeAMuZAgg02QWuwlxlCAuN3xhywK9xWJBNqHsO1Dl7ZN_p59cAMwOY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PzGLNWc3FS78oJLmN6rhiw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVpUDZ6AU2FYHtCZiaTwaGDC2Rfo70ib7rWCBQ3TWiSbg&oe=6B16F586",
-     "permalink": "https://www.instagram.com/p/Df2GGtzE_nS/",
-     "timestamp": "2026-11-17T14:00:24+0000",
-     "er": 0.0049
-    },
-    {
-     "id": "17993341857029976",
-     "caption": "Artist Djo (Joe Keery) headlines All Points East in the PO8001S from our SS26 Riviera Collection. #PersolIcons",
-     "comments_count": 7,
-     "like_count": 2022,
-     "media_type": "IMAGE",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/839559340_18632467795029760_4653240125142562811_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=xk0khpKCYjcQ7kNvwGU12Xr&_nc_oc=AdrsNfQEcyaNWB2PvxwZJxXyPvMcafRv8ENArwWBfoX_RQS5NbBbPXNe96SqIyfUGQo&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=PzGLNWc3FS78oJLmN6rhiw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWf4O6K5YRK2_sagSGC7S0IuWJT0k5MDDgdbtR-33QtJA&oe=6B16EED4",
-     "permalink": "https://www.instagram.com/p/DeO_bFtGFTi/",
-     "timestamp": "2026-10-08T13:00:19+0000",
-     "er": 0.00455
-    },
-    {
-     "id": "17981975295159087",
-     "caption": "A meeting in honor of Italian ingenuity in Ivrea. \nA cultural dialogue connecting maestria, design, and craftsmanship. In the symbolic setting of Olivetti’s legacy, persol joined archiviostoricoolivetti and fondazioneaolivetti, alongside pierfrancescofavino, to celebrate an enduring commitment to functional beauty. \n\n#PersolOlivetti #PersolIcons",
-     "comments_count": 33,
-     "like_count": 1557,
-     "media_type": "VIDEO",
-     "media_url": "https://scontent-sea5-2.cdninstagram.com/o1/v/t2/f2/m86/AQNdQw_XVuQuOAI4SS1cJoGPYZOjIrWVVLOqV20JsCjoloQWVQ8tRWUz35YVobnTIYmjvzs14tXjunVPMwXRJx2PUGLLp7hI-OlJl94.mp4?_nc_cat=107&_nc_sid=5e9851&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ohc=J_R4g-fbk_gQ7kNvwFXxLhI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE2NDUzOTc3NjUyMjUyOSwiYXNzZXRfYWdlX2RheXMiOjM2LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MzEsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=d669f49ee48cee7d&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DODM3QzZCMDJDREI0Rjc3QkMyOThERUZGRDZGRjE4OF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzFENkI0RTVGQTFBMTQ5MTU4QThBOEE0OThFMDNDRDUxX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbC5Ka7kcmRBBUCKAJDMywXQD8euFHrhR8YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=PzGLNWc3FS78oJLmN6rhiw&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UyzqDM1P7OMbmsthncKZp3fhItgvh0HUbteVY8x1S_h2S53EDJLByAu587bW0ahPUQN0vWNDVqvK_MxwN757d9Ev4dMTxTzyeXBWRGCegJtTSo1qzGfczNNKCZKNdAxbStvF&oh=00_AQX--_7w2CudyqiTH9lr2IOtFgFKvNxpq8dwOfmczf50zw&oe=6B131840",
-     "permalink": "https://www.instagram.com/reel/De_e_B9IpeR/",
-     "timestamp": "2026-10-27T09:12:58+0000",
-     "er": 0.00357
-    }
-   ]
-  },
-  {
    "username": "warbyparker",
-   "followers": 616197,
-   "avg_er": 0.00179,
+   "followers": 616826,
+   "avg_er": 0.00166,
    "top_posts": [
     {
      "id": "17957007816274024",
      "caption": "Guess who 😊",
      "comments_count": 211,
-     "like_count": 15030,
+     "like_count": 15068,
      "media_type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/DfVDbI0Fc85/",
      "timestamp": "2026-11-04T18:02:58+0000",
-     "er": 0.02473
+     "er": 0.02477
     },
     {
      "id": "18140796394641432",
      "caption": "coopermanning said brothers. archmanning had no comment.",
-     "comments_count": 27,
-     "like_count": 3188,
+     "comments_count": 29,
+     "like_count": 3307,
      "media_type": "VIDEO",
-     "media_url": "https://scontent-sea5-2.cdninstagram.com/o1/v/t2/f2/m86/AQOPcaMwQEpW1__GaZStvF5GMTm5OnXgESZzq7TSgq-Eep6dZKfe2dJ1T-WGnKf19Rq_ATorQMeTtIZfMYq2KT2hrTQ5TnUvcLOVlQE.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ohc=dPFL4jmdaKMQ7kNvwFhhxDM&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE5MTMzMTU4MTQ2MDU4OSwiYXNzZXRfYWdlX2RheXMiOjcsInZpX3VzZWNhc2VfaWQiOjEwMDk5LCJkdXJhdGlvbl9zIjoxMiwidXJsZ2VuX3NvdXJjZSI6Ind3dyJ9&ccb=17-1&vs=ba7696592542fe&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNUVDNzg0OTBDMUY0QUU0QkE3RTY4M0I3MjdGQjdBQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzAyQUNFMEUxRTBGQzQ1MjM4QzlGMkYyRDZERDBCMzNCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbagfzHpMDkBxUCKAJDMywXQCjbpeNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=KsC-BR2MgyMv2mLWPH9DBw&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UxQVvTGmzufBASnOqKvJHVjty3YFHhbtG96oijE60VSFW7WvMEF1ZTYOCsAzDCkv9i3eeGja9MJyXlt8Tl3UfQLKEpx1xTQIawpyPQ6WmdtXAW26SQ7H9UKD_G0ztxw2euDC&oh=00_AQXLE4aH9UxW42dcGfUmeTP4XGGErT3IoxKuVDPNmtmDxg&oe=6B13037F",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m86/AQOPcaMwQEpW1__GaZStvF5GMTm5OnXgESZzq7TSgq-Eep6dZKfe2dJ1T-WGnKf19Rq_ATorQMeTtIZfMYq2KT2hrTQ5TnUvcLOVlQE.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=9n1jjt7ydQgQ7kNvwHUdULs&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjE5MTMzMTU4MTQ2MDU4OSwiYXNzZXRfYWdlX2RheXMiOjE0LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTIsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=ba7696592542fe&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9GNUVDNzg0OTBDMUY0QUU0QkE3RTY4M0I3MjdGQjdBQl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzAyQUNFMEUxRTBGQzQ1MjM4QzlGMkYyRDZERDBCMzNCX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbagfzHpMDkBxUCKAJDMywXQCjbpeNT988YEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=uihaX742fqLUGAoT_quO_A&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_Vqbull7fAdQKKcNvoguh-az07YqUrxFKJv3Lco6rjKObkud-NrQ_iucSrIkSt4eZO0iIAUosDLPV3KvUxm99oBiBrGhASfeMxW2K8mTzN53UqA8l7OWrdxM08uCQtYpess&oh=00_AQWc5z6jbKquZXP_U2C646CMMNurj4683oeD_274J88qDA&oe=6B1C3DFF",
      "permalink": "https://www.instagram.com/reel/DgLIeO2B8iP/",
      "timestamp": "2026-11-25T18:05:55+0000",
-     "er": 0.00522
-    },
-    {
-     "id": "17954103915247030",
-     "caption": "Making some last-minute adjustments with archmanning before the season starts tomorrow.",
-     "comments_count": 90,
-     "like_count": 3019,
-     "media_type": "VIDEO",
-     "media_url": "https://scontent-sea5-2.cdninstagram.com/o1/v/t16/f2/m84/AQORjPdqCRzibBJHxhBKYYjO84SFh1khO8CCogNm4XSc6gswq5yGB7xqFvB2W2BwLfL7u5tr-uF9BKQFCbuDVTUD06TAJBTvIxHiVtE.mp4?_nc_cat=111&_nc_sid=5e9851&_nc_ht=scontent-sea5-2.cdninstagram.com&_nc_ohc=eFVYxwNH71kQ7kNvwF80XBC&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY0MzA4NjE4MDUwMDYyNiwiYXNzZXRfYWdlX2RheXMiOjg5LCJ2aV91c2VjYXNlX2lkIjoxMDgyNywiZHVyYXRpb25fcyI6MTMsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=efdbc1cde3384fa1&_nc_vs=HBksFQIYTGlnX2JhY2tmaWxsX3RpbWVsaW5lX3ZvZC8wNTQ3QkQwNjJDQTI4NzNDREE3RURDQ0M1QjQyOThCNF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0Y2NDQzNjJEODk4NDVERENERkM1RTE1RUY1RTMwNEFFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACakkv6BmpjrBRUCKAJDMywXQCrqfvnbItEYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZZapAQA&_nc_gid=KsC-BR2MgyMv2mLWPH9DBw&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U2bm0nCjEvwI5PENFlokKkqfyB7JeDclbf48AnE28Xl4e4d5bUvyi9_ziQDjW2BuhNKVGVzMOCbWaJjLlkNrUVhk5yqkTSW0dzVoo0Gsj9A0m-nsHtwyXkwY8pl-h4DziHKM&oh=00_AQX23nnu2gxHZc7eFhcxi4ScpatBtBZ1yHtXy5PaEU4tcg&oe=6B12FBD9",
-     "permalink": "https://www.instagram.com/reel/Dc33xY5wVKW/",
-     "timestamp": "2026-09-04T17:00:29+0000",
-     "er": 0.00505
+     "er": 0.00541
     },
     {
      "id": "18649306900035597",
      "caption": "The wait is over. Preorder your Intelligent Eyewear with Google Gemini, starting now.\n\nOur collection features three frame styles—Alden, Reid, and Wren—inspired by our most recognizable and beloved silhouettes. The frames bring together lightweight comfort and integrated technology, designed for all-day, everyday wear.",
-     "comments_count": 114,
-     "like_count": 2668,
+     "comments_count": 120,
+     "like_count": 2683,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/901355291_18651883318002850_502714540159264573_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=bARH-TZ67g8Q7kNvwHO1BS-&_nc_oc=AdqliAO6-RIV-KDW_L-NnxSDHXtjz4SidhL8HkqtfzXrOkXgr84ftrNLNwqKSPy8NkQ&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=KsC-BR2MgyMv2mLWPH9DBw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWg1y79obuhNJYJ-UvEN9X1f626ueTaxb9O2baxpLvT3w&oe=6B17140B",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/901355291_18651883318002850_502714540159264573_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=OgT69rCiBGUQ7kNvwHYaN7R&_nc_oc=AdpB37Byrrp1p_pSEiPU3PYoUdpxbH2szX8HUijT6MW665fq_QfQhRWuAvsst3RX_t0&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uihaX742fqLUGAoT_quO_A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQU-G1cst_psznlx3cvTCNacNGF5J60UjP0742nXEqA5fQ&oe=6B20164B",
      "permalink": "https://www.instagram.com/p/DfpWCeGlOq8/",
      "timestamp": "2026-11-12T15:09:21+0000",
-     "er": 0.00451
+     "er": 0.00454
     },
     {
      "id": "18400500577163402",
      "caption": "A cheeky behind the scenes, with meganskiendiel and rarebeauty",
      "comments_count": 13,
-     "like_count": 1059,
+     "like_count": 1062,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/893239517_18651237799002850_6553509004921223559_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=8B2082dkDLAQ7kNvwFTrrkL&_nc_oc=AdriXCvAaz6ICgV-DSiOzDnR76dzXwn0gAjvbx0refe88xDw2i2k52Vcy3PyYXWFAyM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=KsC-BR2MgyMv2mLWPH9DBw&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUiI1MiIVpUsuuLteLmCfbhKMxJRMz0JUh4wxQ8v_HUBQ&oe=6B16E449",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/893239517_18651237799002850_6553509004921223559_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=BV7AWGtq4BYQ7kNvwEJcI28&_nc_oc=AdrSQWjNJLKk8x28WV7SiwgcCmyORCK8ExQnsBAigFdKSNA6RtNVNlRW-7bz5waMwDo&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uihaX742fqLUGAoT_quO_A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQV50R8rn4Yb0cccu4b4fwlXm0EA17uEA1Db-4hc7gRNoQ&oe=6B201EC9",
      "permalink": "https://www.instagram.com/p/DfkcjkklNqW/",
      "timestamp": "2026-11-10T17:30:06+0000",
      "er": 0.00174
@@ -349,90 +338,101 @@
      "id": "18117854234033815",
      "caption": "Our new favorite thing. (Designed with rarebeauty, and out now.)",
      "comments_count": 25,
-     "like_count": 738,
+     "like_count": 743,
      "media_type": "VIDEO",
      "permalink": "https://www.instagram.com/reel/Dfcq0bQiaIm/",
      "timestamp": "2026-11-07T17:01:17+0000",
-     "er": 0.00124
+     "er": 0.00125
+    },
+    {
+     "id": "18224267095342438",
+     "caption": "A night to remember 📸 A look back at our Vogue party celebrating the opening of Literatureland, now open to the public at 666 Broadway in NYC. Photo: BFA/Sancho Scott",
+     "comments_count": 13,
+     "like_count": 717,
+     "media_type": "CAROUSEL_ALBUM",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/909639974_18652592998002850_1290095047558303824_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=GsAA0ZjLstUQ7kNvwEDnT-F&_nc_oc=Adq08CBjAEfWTsxqFhnOFFPl1e_tOYnFW-HeMvQ9XPXqXtgxMvDhLk_zqHfrUPWFOaM&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=uihaX742fqLUGAoT_quO_A&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVQLsmbfSR8iSE9X5ddO41ZutN7yAvdlAggpPkv6S5NrA&oe=6B20370F",
+     "permalink": "https://www.instagram.com/p/Dfue3DBF9Rk/",
+     "timestamp": "2026-11-14T15:02:44+0000",
+     "er": 0.00118
     }
    ]
   },
   {
    "username": "jimmyfairly",
-   "followers": 494314,
-   "avg_er": 0.00068,
+   "followers": 495394,
+   "avg_er": 0.00082,
    "top_posts": [
     {
      "id": "18110833001104929",
      "caption": "New coffee stop: Café Fairly by bonjourjacob_ \n45 rue Montorgueil 75002 Paris \n\n#jimmyfairly",
      "comments_count": 43,
-     "like_count": 1881,
+     "like_count": 1882,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/896449856_18645933238029141_4393532286563795417_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Zns4pefRdHoQ7kNvwFat_OO&_nc_oc=AdpcaCZko9KROzOKeTmxXeCvOsddIQO5WDyNrv8kvRmdDiaJtNFzs1BGxO2A-JBf5wY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ft9JVX9NHN5bD_gz9lzQdQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUDcU8ke3siRk_NpUcJcaVZGEDBu3sxjoM2g85FCx7xSQ&oe=6B16DF94",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/896449856_18645933238029141_4393532286563795417_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=Xo6nXd_C5Y8Q7kNvwGg1QNG&_nc_oc=AdqWKAcx6ud15q6tvDpQCfbUQzFbq34G5FTVUPKrSjvENu6l6IDoVR2SaMfuFrXRazU&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=YLdvUFT8ddruLtVuFfo7wA&_nc_ct=FQQ1CCw8FQoVAgAAAA&oh=00_AQVTIuLw8h6Ta4bDWFNgKmzsAizWFyWhxZIA4vUuVlejkw&oe=6B201A14",
      "permalink": "https://www.instagram.com/p/DfeYs0xCY2G/",
      "timestamp": "2026-11-08T09:01:01+0000",
      "er": 0.00389
     },
     {
-     "id": "18134527060670030",
-     "caption": "Your daily optical stop. Meet us.\n\n#jimmyfairly",
-     "comments_count": 23,
-     "like_count": 1049,
-     "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/856273438_18638479576029141_4629413494878638778_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=CJbDoiszoowQ7kNvwEQayNE&_nc_oc=Adpieylzs54hNe6CbgrG2M95SxyJrnnFdqY9SGsn-XkW7i_AtBDxW0ytnP0THDBRvrI&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ft9JVX9NHN5bD_gz9lzQdQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUtJB10ltm2v7zrfUaJBIgjM5RUzVhZcwAO_EO4IQqbjg&oe=6B1713FD",
-     "permalink": "https://www.instagram.com/p/DeoUHXAIHL5/",
-     "timestamp": "2026-10-18T09:01:59+0000",
-     "er": 0.00217
-    },
-    {
      "id": "18347030266278113",
      "caption": "Something festive is coming.\n\n#jimmyfairly",
-     "comments_count": 17,
-     "like_count": 1016,
+     "comments_count": 19,
+     "like_count": 1104,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/931825049_18652297717029141_4028953894278616899_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=FpQ30s5xa6cQ7kNvwGvYq-8&_nc_oc=AdojE2QcfCCItoq36AoVC8L-5v_SNb-C6Iy16WHkMuW0eyby5uUCs5UcTLIG23azKl8&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ft9JVX9NHN5bD_gz9lzQdQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXKpcxfO-SxWOtRospGXbzuoYyfiP9vuqJB5eRN6wSc8w&oe=6B16E9AF",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/931825049_18652297717029141_4028953894278616899_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=Nw9n4Durn50Q7kNvwHvqtPh&_nc_oc=AdqvreAqi3vfUx3ZL0Yx-kcJmwUKs89AqMGutkyyNhBEIpy9_tPvLF3Ky44kE-_Zam4&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=YLdvUFT8ddruLtVuFfo7wA&_nc_ct=FQQ1CCw8FQoVAgAAAA&oh=00_AQUD-N33iTKLa80IxplFQbo7-jQ8LIp8-PLHbPCI_1dvOw&oe=6B20242F",
      "permalink": "https://www.instagram.com/p/DgRxuyJjDQa/",
      "timestamp": "2026-11-28T08:00:59+0000",
-     "er": 0.00209
+     "er": 0.00227
+    },
+    {
+     "id": "18134527060670030",
+     "caption": "Your daily optical stop. Meet us.\n\n#jimmyfairly",
+     "comments_count": 24,
+     "like_count": 1054,
+     "media_type": "CAROUSEL_ALBUM",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/856273438_18638479576029141_4629413494878638778_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=_79QVUx-nJoQ7kNvwFvhdeO&_nc_oc=AdrSwHQ0T1JnFkb8vdt_CQrnkWvyicmpdM6xb4IN7r_S_sCk4o8QbL2SRCsr53DtHtU&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=YLdvUFT8ddruLtVuFfo7wA&_nc_ct=FQQ1CCw8FQoVAgAAAA&oh=00_AQVc5F0EOnNF54SC0i9N_yuR3m3DxQKpjS6dIo58dskhFg&oe=6B20163D",
+     "permalink": "https://www.instagram.com/p/DeoUHXAIHL5/",
+     "timestamp": "2026-10-18T09:01:59+0000",
+     "er": 0.00218
+    },
+    {
+     "id": "18146101438525230",
+     "caption": "ALTITUDE. \nFocus on: The Holidays ’26. \n\n#jimmyfairly",
+     "comments_count": 28,
+     "like_count": 904,
+     "media_type": "CAROUSEL_ALBUM",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/932081984_18651341557029141_6269055592908357248_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=OJzvZHeeBCQQ7kNvwEG9feI&_nc_oc=Adp4axYwWOwXjP7E9ZWr_ln2jMpIfctrGI7vdREUQ1e9MqSftmvflX3FQclWi89T7VM&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=YLdvUFT8ddruLtVuFfo7wA&_nc_ct=FQQ1CCw8FQoVAgAAAA&oh=00_AQWhtKe4AEXOXpSyN0D_EAjGe_Y6qFehymY1ZGKKdjtWRA&oe=6B202434",
+     "permalink": "https://www.instagram.com/p/DgIga_yiG94/",
+     "timestamp": "2026-11-24T17:36:32+0000",
+     "er": 0.00188
     },
     {
      "id": "18092761895246653",
      "caption": "Camera roll leaks, something new is coming. \n\n#jimmyfairly",
      "comments_count": 36,
-     "like_count": 868,
+     "like_count": 870,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/901922769_18647988454029141_3464022083732894917_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=K6I8PVop56EQ7kNvwGrvO-a&_nc_oc=Adp3TsECpgjyzzRuBJDKg3IF-vwV5MaAR_oRF_gLvT4iHkQbDh6jJy7R4R4zMoUJmPw&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ft9JVX9NHN5bD_gz9lzQdQ&_nc_ct=RQosPBUKFQQAAAA&oh=00_AQURD-ILby31j_N7msrTqM9zz17x3sPBCTwknO-gw6Nibg&oe=6B16E6F1",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/901922769_18647988454029141_3464022083732894917_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=p4LkmZXWBIcQ7kNvwEV23qn&_nc_oc=AdqcZEQrdszNmZCRGJBB3jzuFzsMmw4FV5ER9ZrOMcKrL4K83V9zxwHKJPir9tz_9Qs&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=YLdvUFT8ddruLtVuFfo7wA&_nc_ct=FQQ1CCw8FQoVBAAAAA&oh=00_AQWtx0FBn1pBGEWtNtDvv9LYQsiRL4x8EMKKzosmWPL4gg&oe=6B202171",
      "permalink": "https://www.instagram.com/p/DftutEGCKn9/",
      "timestamp": "2026-11-14T08:01:51+0000",
      "er": 0.00183
     },
     {
-     "id": "18146101438525230",
-     "caption": "ALTITUDE. \nFocus on: The Holidays ’26. \n\n#jimmyfairly",
-     "comments_count": 26,
-     "like_count": 875,
-     "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/932081984_18651341557029141_6269055592908357248_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=5EhL1x6CqI8Q7kNvwGy-P-R&_nc_oc=AdrBZZWCxlo2o6ibNy3MGCm1z7QEWarX8WQ2yAObv_i9oi3xTULVTVAVx-bKguhBh1g&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ft9JVX9NHN5bD_gz9lzQdQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUUsaeKP8VtQMDxltZ4pWZ02bME-zSJoO1ZLKyWmXaqVA&oe=6B16E9B4",
-     "permalink": "https://www.instagram.com/p/DgIga_yiG94/",
-     "timestamp": "2026-11-24T17:36:32+0000",
-     "er": 0.00182
-    },
-    {
      "id": "18028682708914692",
      "caption": "Caught in the wind. Stay tuned. \n\n#jimmyfairly",
      "comments_count": 48,
-     "like_count": 820,
+     "like_count": 827,
      "media_type": "VIDEO",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNJMMBtm_oFab4njLDQe-yKtd14iLCMtLBs_pKAGFMtZQX4kEh3yWYjPok-XUU3a-kquClTSvawayTWsUbsqVQ4aJMLyeRl78kGyvU.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=F94og91CRSUQ7kNvwHgXkFW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjY2ODc5NTIyMzUzODUxNCwiYXNzZXRfYWdlX2RheXMiOjE1LCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=91293b209570ebd1&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zOTBBQzI0RkNFQ0U0MkNFOTRDQjk4QTI5RTZFMDU2M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzUzODAwOTE3ODk3MjRBRTZBMzQ5MkYxQzRENjMyMTFFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACak7bf0qdC9CRUCKAJDMywXQCQAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=ft9JVX9NHN5bD_gz9lzQdQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U4UauFMDYJVYQlJi60Qi4TCxLOJ24VpZzsHpcAgk7_1EQnfUNjCrkBFdFRpvwk9YIq4giYk40db2rUH0cPXzqyvnK-adJqdy7I8EFfMTnHM65LLF1tCo7NBiNIxPIlYRc-66&oh=00_AQX8Iv0u1Hbzp7z1I9a1VemtRE0z36Iye5f_lKxKPUIykQ&oe=6B12F42A",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m86/AQNJMMBtm_oFab4njLDQe-yKtd14iLCMtLBs_pKAGFMtZQX4kEh3yWYjPok-XUU3a-kquClTSvawayTWsUbsqVQ4aJMLyeRl78kGyvU.mp4?_nc_cat=105&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=V12sBhKHzngQ7kNvwHvKulI&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzIuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MjY2ODc5NTIyMzUzODUxNCwiYXNzZXRfYWdlX2RheXMiOjIyLCJ2aV91c2VjYXNlX2lkIjoxMDA5OSwiZHVyYXRpb25fcyI6MTAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=91293b209570ebd1&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8zOTBBQzI0RkNFQ0U0MkNFOTRDQjk4QTI5RTZFMDU2M192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzUzODAwOTE3ODk3MjRBRTZBMzQ5MkYxQzRENjMyMTFFX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACak7bf0qdC9CRUCKAJDMiwXQCQAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZeadAQA&_nc_gid=YLdvUFT8ddruLtVuFfo7wA&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UwUbMR1oPOK8vagMHlLkJt5PsP9BkB_Zv1GTH_DS2O4qsSUpX9t75VceiT-_yiE0m7U9TJRYH2FOmGATDTfO8ulxHi__DxkUo2_xuWUlzkAKSVd3tWoOtiZ6lNmck8GUYh-0&oh=00_AQWzPz64VdzB43tr6pNpSMk5XI49RFmzUzdtfhox8Vb0pg&oe=6B1C2EAA",
      "permalink": "https://www.instagram.com/reel/Df10JeHISiS/",
      "timestamp": "2026-11-17T11:26:16+0000",
-     "er": 0.00176
+     "er": 0.00177
     }
    ]
   },
   {
    "username": "eyerim.eyewear",
-   "followers": 113402,
+   "followers": 113398,
    "avg_er": 0.00031,
    "top_posts": [
     {
@@ -451,7 +451,7 @@
      "comments_count": 6,
      "like_count": 69,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/568750158_18532655641045646_577701907270879083_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=c1ViN0OhISYQ7kNvwF8rnRs&_nc_oc=AdpBqgx9x0Y-I6gMnOXnNsYM9Q5Uxzup9SyZm_ROVCBroAS0Jozw3ho7Z5ZLc9Ud13U&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=86hO8YHRcZbhNzIc9QD85w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVKhKuhymJr_0yYC_6ZIFpJDcfSWkd1BEIBQPTM_F1mCA&oe=6B171520",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/568750158_18532655641045646_577701907270879083_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=eofUeiy2aHoQ7kNvwGF8LX6&_nc_oc=Adru8CUeircFNlVU1R8zYYOG2MOHwIyi3kr7vasSSJu54OnDSp-JPxny5Uqm-3Sw-dg&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-enaslrqs8GfGydtF6qmxQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUYJyGD3w331top4Ms3A8w8q-vDxiOyRAd4Ky7fgtDn4g&oe=6B201760",
      "permalink": "https://www.instagram.com/p/DQG-IMgDc7I/",
      "timestamp": "2025-10-22T10:55:20+0000",
      "er": 0.00066
@@ -462,7 +462,7 @@
      "comments_count": 0,
      "like_count": 68,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/526362247_18517085473045646_4282070611026397229_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=AHjB3FLX1lAQ7kNvwFhgvz3&_nc_oc=Adrsu_bos89I3_4od1pZMgEUVZLMTFeB3Wma3DsLPMJ8bS-yIUvcl6vYTOq3K6jEzFY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=86hO8YHRcZbhNzIc9QD85w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUkqp1ojkPktUF8U0Eg0wG6ZEzGnLEF7G9oJv0VaGnh-Q&oe=6B170B69",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/526362247_18517085473045646_4282070611026397229_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hcIEzXuUiuEQ7kNvwFKq_gO&_nc_oc=AdpdY8PfWUvwEdB75YFtGYaTlAxnN3J3zoiac6r_p_OZ97qErfWEcL-oTCzcl6VXdbM&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-enaslrqs8GfGydtF6qmxQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXZjfrPIxV_CKgTmJQTqRLuBD6-v3CaoLhdM7KwPdrgCw&oe=6B2045E9",
      "permalink": "https://www.instagram.com/p/DMx1U7PK8vX/",
      "timestamp": "2025-07-31T16:20:11+0000",
      "er": 0.0006
@@ -483,7 +483,7 @@
      "comments_count": 2,
      "like_count": 46,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/785362451_18615765805045646_7959447825756635999_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=LpYqEWahfckQ7kNvwGsLXEa&_nc_oc=AdpUEIwaEwtgAd7VDckCsreGsO4KlCtaG7MD6CG5ybTDYBP38xj12kXw8aVbrKeGtGk&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=86hO8YHRcZbhNzIc9QD85w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVK0hmd4412sAq9zMwE92-xborRv5qcRGoXjbv_suN-2A&oe=6B1712CA",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/785362451_18615765805045646_7959447825756635999_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=i_L0DpYJu-kQ7kNvwFw7JXG&_nc_oc=Adq_5vY8TP49gutyU6iSB0hgNI2yJ31LX6F_WAOplVAQXnt93dbUqngxQYyGvNJ8nIA&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-enaslrqs8GfGydtF6qmxQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXZ3R9yg9TmfCIZxsXCdEQ4T7ERysW3ZeCrGEMoOXj8JA&oe=6B20150A",
      "permalink": "https://www.instagram.com/p/Dcd2xjslxKb/",
      "timestamp": "2026-08-25T14:30:34+0000",
      "er": 0.00042
@@ -494,7 +494,7 @@
      "comments_count": 1,
      "like_count": 43,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/656654030_18570692233045646_7193905989837431978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Vp5IF9sS9_cQ7kNvwHYSc2Z&_nc_oc=Adrb6AOrNMRWg1NZEq4kLQ9ZnHJChnWEuvoU0k-U4fIOqe9we6Mws181ojtn-yuj3Aw&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=86hO8YHRcZbhNzIc9QD85w&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUeUnH-A1EUIjG1IVVBXXUUB0FczOQTaPaXB10c92zRVQ&oe=6B16E02C",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/656654030_18570692233045646_7193905989837431978_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=hWVUE8UoeqgQ7kNvwEUaUHb&_nc_oc=AdoiOHaDPXEorX-o4grgoGhDcaUZKyrGNgaUVCyVgS0nD1EMDvJP-bD5w3y-9Esl_5g&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-enaslrqs8GfGydtF6qmxQ&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWNlLkzAko1pJb_UqHievYycZw72QF9xEBUv1HZUUN2LA&oe=6B201AAC",
      "permalink": "https://www.instagram.com/p/DWUJvqSl80d/",
      "timestamp": "2026-03-25T16:55:42+0000",
      "er": 0.00039
@@ -503,26 +503,26 @@
   },
   {
    "username": "aceandtate",
-   "followers": 194029,
+   "followers": 194186,
    "avg_er": 0.00012,
    "top_posts": [
     {
      "id": "18129994591857355",
      "caption": "Spaces, objects and art that caught the eye of jhonathanbaena lately.",
      "comments_count": 10,
-     "like_count": 327,
+     "like_count": 335,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/934323693_18655819258026762_2077053483884043291_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=sdq3JZwrwpMQ7kNvwEdztIl&_nc_oc=Adq16DuGhjnHRQR6SFeJnMgqDyNyGdCwuRl6I_GxL351jTaCzgf8zJZeVF1tO-Muugw&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-m9D-j8BLb5Cw4OIHkI4lg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQX8HL0_Wl9YuESWU6JYeiy8DKqmz7aBtx_eZUjK_WRgDw&oe=6B16E4BA",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/934323693_18655819258026762_2077053483884043291_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=eHljaYzb-vAQ7kNvwGH2B0J&_nc_oc=Adrr8_rzDFnly__pPk6OsikYTHZsq9iTH-xlZbs0H_7sY9abZ7PF4JOTNjok0YOyoTA&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sZiiR5Xw-MtGdN4O2c5RGw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWVBUp6T9Zw0tZTw7ysBGJl98Ujaohjxvu24IohAdW51Q&oe=6B201F3A",
      "permalink": "https://www.instagram.com/p/DgNzXV8iOSy/",
      "timestamp": "2026-11-26T18:58:16+0000",
-     "er": 0.00174
+     "er": 0.00178
     },
     {
      "id": "18635324296006220",
      "caption": "An all-black collection for those who know that black is never just a colour, but an elegant canvas for discerning self-expression.\n\nThe Black Drop is out now. Shop online and in-store.",
      "comments_count": 47,
      "media_type": "VIDEO",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQNRLMpCCAXhixGcXoiN2dEJY-f7fOfVlc2YxsQac5q5nJAShCsRL8Ai694zHNEnYyDTpu4JvgNlg2NyElpdihSdWZpwMrFzGUD4ZoM.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=A9Y05W-PRKsQ7kNvwH7-3ec&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ1MTgzODM1MDIxOTUzNywiYXNzZXRfYWdlX2RheXMiOjczLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=65b75466829c7e97&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DNjQ4NDY4QkY1M0UxNTYyQzVFRTQ4OTZBRDkwRUQ4NV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0IyNDQwQkNBREE2RUQwOThCNjUxNTYwRTBDMkI5NkI1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACai5JbSjpyUBRUCKAJDMywXQD5mZmZmZmYYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=-m9D-j8BLb5Cw4OIHkI4lg&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U06zM-dvuf1boc4xlMSkXvEE0QZCPEujXhbM0bjCFQ-enrB2o-VYG9UqmUeLrd85cKIQvNjSAbIRtRrhvbO1302M_OvBBOrLEy6QRLPnexIxzcTc5JAcMKJeQ8na_fcr6xpS&oh=00_AQX2dm7KrIAUtDN8dfxio2ShXDy8D-X4iYhLCMqhtz8kEA&oe=6B13200F",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/o1/v/t2/f2/m86/AQNRLMpCCAXhixGcXoiN2dEJY-f7fOfVlc2YxsQac5q5nJAShCsRL8Ai694zHNEnYyDTpu4JvgNlg2NyElpdihSdWZpwMrFzGUD4ZoM.mp4?_nc_cat=106&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=Lt1rRlESxakQ7kNvwH3xMJL&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTQ1MTgzODM1MDIxOTUzNywiYXNzZXRfYWdlX2RheXMiOjgwLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MzAsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=65b75466829c7e97&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DNjQ4NDY4QkY1M0UxNTYyQzVFRTQ4OTZBRDkwRUQ4NV92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyL0IyNDQwQkNBREE2RUQwOThCNjUxNTYwRTBDMkI5NkI1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACai5JbSjpyUBRUCKAJDMywXQD5mZmZmZmYYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=sZiiR5Xw-MtGdN4O2c5RGw&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U0n15_HIzxSar70TYGjcQjb40HI3g5WH5r2z5GzqppLsljBGFqkkeR4LbFXuBYKhZBZSPhTJqsoUFokie4GCUa45n7xhQ5uVzK-jIB-91eClo34ttL49CZ9M6eeGV0i1O0Mr&oh=00_AQVbxtchb8y6yiCUXpHhr63Ao74h2r_MrsdxpHa7lRn55g&oe=6B1C224F",
      "permalink": "https://www.instagram.com/reel/DdhDOFJo6yW/",
      "timestamp": "2026-09-20T16:49:36+0000",
      "er": 0.00024
@@ -532,7 +532,7 @@
      "caption": "The Black Drop is out now. A selection of classic styles reimagined in all-black for an even more timeless look.",
      "comments_count": 43,
      "media_type": "VIDEO",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQN8zTfUupHqOwi5ttLxCGBNI1zLXfaHgm0FoNT0FkKjUhJUj_O8GCRNx0o4rcoyLkOqrIgxym7mo1LPBOq2X62fqYRWUld9nFJB7wU.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=IsWMb70ld0cQ7kNvwFUQsnT&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg5NTM3OTcxNTIxODYwMywiYXNzZXRfYWdlX2RheXMiOjcyLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=1417ae48c5d6e145&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CRTRFRDAyQTQ2MTdFMjZFOEZGOTY1NTkwQkNDNzBCMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzcwNDBFQzhCNkUzRDE5MkNDMUQxOUVFQUJCOEZENTk3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbW8p6qz_XdBhUCKAJDMywXQDpR64UeuFIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=-m9D-j8BLb5Cw4OIHkI4lg&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U3YBYIFaTB46fRaH8sKYOHFjPO_62BJyb8sdaTAqVD3GEU6cUsXJqsZK5DlIECsnPucGXKVnTZgOgKo-6PSYHwfCF5IuVUEAbUvB20SiB-bZWBIIJREUj1p5T7G0uACDXS9f&oh=00_AQUfdrBx9LgEU5vB2FRWWVpGTx3YDGZoUNL8KDKzDIcrnQ&oe=6B12FC27",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/o1/v/t2/f2/m86/AQN8zTfUupHqOwi5ttLxCGBNI1zLXfaHgm0FoNT0FkKjUhJUj_O8GCRNx0o4rcoyLkOqrIgxym7mo1LPBOq2X62fqYRWUld9nFJB7wU.mp4?_nc_cat=102&_nc_sid=5e9851&_nc_ht=scontent-iad6-1.cdninstagram.com&_nc_ohc=XxRP9rVP9csQ7kNvwH-O1x5&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTg5NTM3OTcxNTIxODYwMywiYXNzZXRfYWdlX2RheXMiOjc5LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MjYsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=1417ae48c5d6e145&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9CRTRFRDAyQTQ2MTdFMjZFOEZGOTY1NTkwQkNDNzBCMl92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzcwNDBFQzhCNkUzRDE5MkNDMUQxOUVFQUJCOEZENTk3X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACbW8p6qz_XdBhUCKAJDMywXQDpR64UeuFIYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=sZiiR5Xw-MtGdN4O2c5RGw&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U5k06Xl9Tp-dkTSwQHmoTCOm553HH3XPTgm9aTJ6cOpy4vxsQ-qARxYruzbMJQ5bTT6gs209vYINe_PBHRa-2vd5arlgcxQqrTXIL4e9bb0uFRVXaDFzMpMV4sf7NTHAqi-q&oh=00_AQX7afTnERCUjJXvyel9gU7-b2rcnCrWKzpkKXJWWYpbRA&oe=6B1C36A7",
      "permalink": "https://www.instagram.com/reel/DdjowzMoIgo/",
      "timestamp": "2026-09-21T16:56:12+0000",
      "er": 0.00022
@@ -542,7 +542,7 @@
      "caption": "We just opened our doors in Valencia and asked nuelpuig to show us around the city. Featuring the new Hiro frames as a perfect addition to a day of sightseeing.",
      "comments_count": 40,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/818988066_18632797948026762_265572031233927779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=PewtckIWhgYQ7kNvwEVVkOs&_nc_oc=AdpgyhJpllNiByPbfxYEYMPwVmNAM3R4d6EDssJaVwhgX_MrpmvPdArYCcjE2mZ3760&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-m9D-j8BLb5Cw4OIHkI4lg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQUPWFMbIVKMsFXP4z7KaUzO15sIk7ohLFIB1FwrLPghLA&oe=6B16EA9C",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/818988066_18632797948026762_265572031233927779_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=krQqpytWphwQ7kNvwEg6OcT&_nc_oc=Adrgpqxh-X3y7L1xcKYYhTUWf38wvkStejDBIBKd2eKRimku-s3uo1oELw21_Rwtl3Q&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sZiiR5Xw-MtGdN4O2c5RGw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVyVcqrkSyqwZc3ip1gYpWfqmCF8Z7PixXejqPAyn0EXQ&oe=6B20251C",
      "permalink": "https://www.instagram.com/p/Ddoy4mzCMyS/",
      "timestamp": "2026-09-23T16:59:23+0000",
      "er": 0.00021
@@ -552,7 +552,7 @@
      "caption": "A day in The Hague by jankonink and l.evi. From the city to the coast, the views are even better when they’re framed by glasses like these.",
      "comments_count": 28,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/892370352_18649007356026762_2175653282051962591_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yjukHpwA96YQ7kNvwERJVyY&_nc_oc=AdpZPaU9ypGeqhWKrgtTGgbcZFTP9TYz3csWSKo-UFgswlfX6NcaCO1NCet37zuIFXE&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-m9D-j8BLb5Cw4OIHkI4lg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQV4AGtWmFYyAmoQ96H4ER_rKre2IoaRc67golXJzQJR7w&oe=6B16FE67",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/892370352_18649007356026762_2175653282051962591_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JPYhKD3OPBgQ7kNvwG1d8Hh&_nc_oc=Adrs8bfNKPTeH60SCfvhXesjuB3f-XVW2l0Vh8FifRddHGQ7Oa1-6U4ErnCSr0uCTHQ&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sZiiR5Xw-MtGdN4O2c5RGw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVhQSh-fVLm141avX5zyZzzNLv51S_yKg1BhmaYtRP6Pw&oe=6B2038E7",
      "permalink": "https://www.instagram.com/p/DfZ4STrCAu6/",
      "timestamp": "2026-11-06T15:00:46+0000",
      "er": 0.00014
@@ -562,7 +562,7 @@
      "caption": "An evening to remember. Last night we celebrated the opening of our new flagship store in Barcelona – formerly projectlobster, now transformed fully into Ace & Tate. Our local community showed up to launch this new milestone in style. Nos vemos en las tiendas!",
      "comments_count": 21,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/833297921_18635879575026762_2972890023720872824_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=K1dDTt-YC0QQ7kNvwGs0mKJ&_nc_oc=Adoav_jMWXj0VPpOPDIDKqaoeAYPT8YRC1sygZOPenKWWixz2BUofdFX33UnAwcbfdg&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=-m9D-j8BLb5Cw4OIHkI4lg&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQU4LvNwvdEYZtuptoS8C7Qz-HyReE18VP3odKCLUx35ug&oe=6B16E363",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/833297921_18635879575026762_2972890023720872824_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=mbhsCXQl9KIQ7kNvwHGM3Uf&_nc_oc=AdrAoVClx-HpWStIX6By25ExNgzW7hztXMR51IcYplxZofV37qnjWj_6JqDqxbtB1GE&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=sZiiR5Xw-MtGdN4O2c5RGw&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQXTnBWXvGJEug4YGRtTuSVyCKG9_01pH-WLGm2q1tsNjw&oe=6B201DE3",
      "permalink": "https://www.instagram.com/p/Dd_tU41iOxZ/",
      "timestamp": "2026-10-02T14:33:21+0000",
      "er": 0.00011
@@ -571,35 +571,35 @@
   },
   {
    "username": "meller",
-   "followers": 947061,
+   "followers": 952027,
    "avg_er": 1e-05,
    "top_posts": [
+    {
+     "id": "18133616920799980",
+     "caption": "LIFE IS HARD. WE MADE SOMETHING SOFT.\nAW26 COLLECTION\nBY MELLER",
+     "comments_count": 26,
+     "media_type": "VIDEO",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/o1/v/t2/f2/m86/AQM0kkxMB4fGFg7PAi8Wb9tOKHHbGcPOKQ8zvW1nIQKjOHlCsHng96TpITXtoD2ige-eH_TISVrZCLxNcSYbR2-n1ct2Y2A6fLAr4io.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_ohc=ZBB0A0s8wx0Q7kNvwGtjcPm&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE0OTAwOTYwNzY3NzEzMSwiYXNzZXRfYWdlX2RheXMiOjIzLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6NDUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=636e89c6ae9b9e04&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wMDlBQzM1QUU5NjU0Mjk3QUMwOTU0MjEyNjJDRUI4NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQwMzAzN0I1MUU5NTQyNTg4MjIwMzg3QzI2NDA5RDFDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaW05LYlMGKBBUCKAJDMywXQEaAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=4GosVRBhMaamCVKEYbVfjg&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U_oxNcDGdYBGaD71vonCY3Eu1Di58c-A0AfJIXratdrU_wwDr6denNinHm1sNzJNVVBRPfk6Uo5OfUkQa8Yhhj9QFF2J6rNDmPrBAYM6EkwdsuQO5n_hJP7qRy81kJBR6pMn&oh=00_AQVPnReL2zc_8vvT6gJJ1Nt0eImK1oHs2CXGiD6LJHLOww&oe=6B1C4D45",
+     "permalink": "https://www.instagram.com/reel/Dfz_XZUxdq9/",
+     "timestamp": "2026-11-16T18:24:17+0000",
+     "er": 3e-05
+    },
     {
      "id": "18133851580739884",
      "caption": "Can’t zoom out of this Brazil vibe 🇧🇷",
      "comments_count": 24,
      "media_type": "VIDEO",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsMDoY_l7AvU5SREeb5-yoE2t1ZR-zDf-EN1wbclI72qJjSTLJI8iizzd2tJ40sMcJhb79saM7T6Ka_4LwugxjVLpu6Bel71lXcbQ.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=_TrfbuY_W2AQ7kNvwEYKMcW&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY4ODI4ODg0NjIxNTExNSwiYXNzZXRfYWdlX2RheXMiOjMwLCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f1b270ca9b77b866&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DODUxNUQ0RkU2N0M0MzFFQTIwNUFFRjRGMjVDOEE3Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzc1RkIyMUJFOTE3RjQ4NThBRUNDNUMxMUIwQTE5MzI1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaW36ePrN__BRUCKAJDMywXQC9EGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=ZdpOAuJE1sGmtZnOrbIPyQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U7zDtY19zEOye17YCpQjZA9UvQ-iVZCe7kohTgvx2GtJOT0HGIr50iIFX7sSSuuMLvWT493X7xta7525mct-t_567ik5z8GSvnO9EYzL_VWKQtsl2eLZJ-wnSgI6X_Es7HMf&oh=00_AQUoeyW9D-lLdUG-C2aZSrJkL7Lj4Hlm2PytUw2242Nhzw&oe=6B12FF5E",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m86/AQPsMDoY_l7AvU5SREeb5-yoE2t1ZR-zDf-EN1wbclI72qJjSTLJI8iizzd2tJ40sMcJhb79saM7T6Ka_4LwugxjVLpu6Bel71lXcbQ.mp4?_nc_cat=109&_nc_sid=5e9851&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=8SycWxlmy2wQ7kNvwE6bdGA&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTY4ODI4ODg0NjIxNTExNSwiYXNzZXRfYWdlX2RheXMiOjM3LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6MTUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=f1b270ca9b77b866&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC9DODUxNUQ0RkU2N0M0MzFFQTIwNUFFRjRGMjVDOEE3Q192aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzc1RkIyMUJFOTE3RjQ4NThBRUNDNUMxMUIwQTE5MzI1X2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaW36ePrN__BRUCKAJDMywXQC9EGJN0vGoYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=4GosVRBhMaamCVKEYbVfjg&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=UynczLhUi7KW2jxuLYqulwdJI9IdNkVZetzgfx_CPRrX8puDq6wkDKUL-36WGH4otJxA3KJUWjBeDoT87xctQqMnNqgkzvol2AhQ5nTrtNYE0EDxwLJQchFkms9zjo2U7b4L&oh=00_AQWo6bxCExaibSNMGOIifKb3d-6TF9YthMlvzgbUYnZIHA&oe=6B1C39DE",
      "permalink": "https://www.instagram.com/reel/DfP8-SmxiRm/",
      "timestamp": "2026-11-02T18:29:52+0000",
      "er": 3e-05
-    },
-    {
-     "id": "18133616920799980",
-     "caption": "LIFE IS HARD. WE MADE SOMETHING SOFT.\nAW26 COLLECTION\nBY MELLER",
-     "comments_count": 22,
-     "media_type": "VIDEO",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/o1/v/t2/f2/m86/AQM0kkxMB4fGFg7PAi8Wb9tOKHHbGcPOKQ8zvW1nIQKjOHlCsHng96TpITXtoD2ige-eH_TISVrZCLxNcSYbR2-n1ct2Y2A6fLAr4io.mp4?_nc_cat=104&_nc_sid=5e9851&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_ohc=6XmS5_rhOeAQ7kNvwGrRfGt&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLmRhc2hfYmFzZWxpbmVfMV92MSIsInhwdl9hc3NldF9pZCI6MTE0OTAwOTYwNzY3NzEzMSwiYXNzZXRfYWdlX2RheXMiOjE2LCJ2aV91c2VjYXNlX2lkIjoxMjM3NCwiZHVyYXRpb25fcyI6NDUsInVybGdlbl9zb3VyY2UiOiJ3d3cifQ%3D%3D&ccb=17-1&vs=636e89c6ae9b9e04&_nc_vs=HBksFQIYUmlnX3hwdl9yZWVsc19wZXJtYW5lbnRfc3JfcHJvZC8wMDlBQzM1QUU5NjU0Mjk3QUMwOTU0MjEyNjJDRUI4NF92aWRlb19kYXNoaW5pdC5tcDQVAALIARIAFQIYUWlnX3hwdl9wbGFjZW1lbnRfcGVybWFuZW50X3YyLzQwMzAzN0I1MUU5NTQyNTg4MjIwMzg3QzI2NDA5RDFDX2F1ZGlvX2Rhc2hpbml0Lm1wNBUCAsgBEgAoABgAGwOIB3VzZV9vaWwBMRJwcm9ncmVzc2l2ZV9yZWNpcGUBMRJjb3B5X3NhbXBsZV9ncm91cHMBMRUAACaW05LYlMGKBBUCKAJDMywXQEaAAAAAAAAYEmRhc2hfYmFzZWxpbmVfMV92MREAdf4HZazBAQA&_nc_gid=ZdpOAuJE1sGmtZnOrbIPyQ&edm=AJ-jyNUEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_enc=U8qDPtYCB089NUh_oEsgYpLiOqH9hCTnBLahlNBLk_V8qHkkE__a4DBKNz6kyV1JhMlWxxQkHi6B1bsINlVEC1pjIzjQWMzCuoBthiQi07XtNS4A9TgRioBCI7vS02QfxVcY&oh=00_AQVDHNGC2n4zX3hzLIhL0pwphIYy6ScLgGAmFofaX4HQNQ&oe=6B1312C5",
-     "permalink": "https://www.instagram.com/reel/Dfz_XZUxdq9/",
-     "timestamp": "2026-11-16T18:24:17+0000",
-     "er": 2e-05
     },
     {
      "id": "18113564966234493",
      "caption": "Winter-approved shades 🥶",
      "comments_count": 17,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/902113512_18656196325015718_4173964686627321206_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=CsLYv4sJyDgQ7kNvwFMXfuZ&_nc_oc=AdrrQDJ3bhEvPEo4ph819O3p6h640VEqWRIZHepUG24AcIqgIWKBOLZVgfXBxKQ1qp4&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZdpOAuJE1sGmtZnOrbIPyQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWrrrlKFhnUfvdl1uo61leO6iIZhyFaKvJNbvfOR9iSXw&oe=6B16DCF6",
+     "media_url": "https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/902113512_18656196325015718_4173964686627321206_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=JR3MW9lXu6EQ7kNvwHfBeFA&_nc_oc=Adr_KyWVwnlIa0K-2MbehQyw-9BjQAV9I-GfoNV-rJJmpcd7-uzOtqtQrQc9IbBeaAs&_nc_zt=23&_nc_ht=scontent-iad6-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4GosVRBhMaamCVKEYbVfjg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVKGZOLzcA8KhUhEsB99080pQ1ChyOcObUieh2RCCOfSg&oe=6B201776",
      "permalink": "https://www.instagram.com/p/Dfkj4vkkaNm/",
      "timestamp": "2026-11-10T18:34:09+0000",
      "er": 2e-05
@@ -607,9 +607,9 @@
     {
      "id": "17873555574678636",
      "caption": "Just dropping by some familiar faces",
-     "comments_count": 15,
+     "comments_count": 16,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/901566016_18655859605015718_2811936734416273083_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=pXfSsYo-idYQ7kNvwHU3R1Q&_nc_oc=AdrXrFuudDCTyqqXWve8Vn1ZoncWVbo9DEWh6Mh8BJ5Eo3FwDTEAX3CFjwXud5JZ2wY&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZdpOAuJE1sGmtZnOrbIPyQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQXGA_2LFMy8NAhFf3Zprk7GCGmho0TnoC-I85eCBNVMYQ&oe=6B170DE6",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/901566016_18655859605015718_2811936734416273083_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=yIfX0yc4AfkQ7kNvwEI4yN3&_nc_oc=Adoe3y7xJrKt4O_h1KbX0pKtLCXXcyszqntvO_0FS1GkWST-pe5v69-TU8-e3a15H4U&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4GosVRBhMaamCVKEYbVfjg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQWRdHCjejPfSAKZklX8fy6pdG1UI5tZXbOudDg14Is_ug&oe=6B201026",
      "permalink": "https://www.instagram.com/p/DfiBWzLkdhc/",
      "timestamp": "2026-11-09T18:53:57+0000",
      "er": 2e-05
@@ -619,7 +619,7 @@
      "caption": "So hungry I could eat a trip to Brazil…",
      "comments_count": 17,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/883244240_18654504265015718_6579951316300923748_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=Ew7nrfc0XCAQ7kNvwFMdghz&_nc_oc=AdqJBnlamp9kGNx4UuxH5-CmHQBUj5IwDIrfjAe6E6hdZNiWAnP1a7QRS9wNWXO_GOc&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZdpOAuJE1sGmtZnOrbIPyQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQVYqcaoQ5k5FRyE5dTLOmJLmpD-irfMhvzi8eCOPxadbA&oe=6B16E0EC",
+     "media_url": "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/883244240_18654504265015718_6579951316300923748_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=h0Ip2vSnuIcQ7kNvwHaLtBS&_nc_oc=AdoKh1Aziob9DbUKeYtaqowe6u4FVh3Yq9fi1uNpnhvtQzboq0LDysB19dFGktS3JpY&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4GosVRBhMaamCVKEYbVfjg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQUO7dl0lhrsuGK6qEnZcBbCVJr6zTff-h_DseeVYVaBkA&oe=6B201B6C",
      "permalink": "https://www.instagram.com/p/DfXyPlBEdUF/",
      "timestamp": "2026-11-05T19:29:29+0000",
      "er": 2e-05
@@ -629,7 +629,7 @@
      "caption": "Hips don’t lie. Camera roll doesn’t either🙂‍↕️",
      "comments_count": 19,
      "media_type": "CAROUSEL_ALBUM",
-     "media_url": "https://scontent-sea5-2.cdninstagram.com/v/t51.82787-15/841609776_18644569855015718_612353987132922430_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=f_AWXuKa95AQ7kNvwExdGHH&_nc_oc=AdpUu7W5xJNh5kDJxT8EMIuzvJR0nSiLUmt8jbLJ1wgT52HwnwWiGIN-EvXHoCHB8lk&_nc_zt=23&_nc_ht=scontent-sea5-2.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=ZdpOAuJE1sGmtZnOrbIPyQ&_nc_ct=RQosPBUKFQIAAAA&oh=00_AQWaxdFL8PA9jmeFRlGyq5syNUOo_KyNXHvjNWToFV4GCw&oe=6B16F327",
+     "media_url": "https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/841609776_18644569855015718_612353987132922430_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=105&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&_nc_ohc=QPLWCr_sb4cQ7kNvwFeaFyp&_nc_oc=AdqyC3h7KiIg_ESEuWGOmM3D1iPtZON-vIuIpy9JhQ54zoglJSMQ1U91zG_gDRzkMdg&_nc_zt=23&_nc_ht=scontent-iad3-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=4GosVRBhMaamCVKEYbVfjg&_nc_ct=FQQ1Ciw8FQoVAgAAAA&oh=00_AQVLj4hKgtD1tGsfwgjkVDwCgWHNUJb5W9me-Rj5jwANMQ&oe=6B202DA7",
      "permalink": "https://www.instagram.com/p/DeUovl8DNEN/",
      "timestamp": "2026-10-10T17:37:21+0000",
      "er": 2e-05
