@@ -1,13 +1,13 @@
 # Класация
 
 ## Конкуренти по ангажираност (лайкове+коментари / последователи)
-- @warbyparker: 0.31% (619199 посл.)
-- @persol: 0.28% (446697 посл.)
-- @silhouetteeyewear: 0.24% (128507 посл.)
-- @jimmyfairly: 0.10% (498953 посл.)
-- @eyerim.eyewear: 0.03% (113778 посл.)
-- @aceandtate: 0.02% (194357 посл.)
-- @meller: 0.00% (964222 посл.)
+- @warbyparker: 0.31% (619877 посл.)
+- @persol: 0.28% (446909 посл.)
+- @silhouetteeyewear: 0.23% (128501 посл.)
+- @jimmyfairly: 0.10% (499429 посл.)
+- @eyerim.eyewear: 0.03% (113739 посл.)
+- @aceandtate: 0.02% (194358 посл.)
+- @meller: 0.00% (966102 посл.)
 
 ## Най-добри наши постове
 - 0.1587 CAROUSEL_ALBUM https://www.instagram.com/p/DOnSuHECuma/
